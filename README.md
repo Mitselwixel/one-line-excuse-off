@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/Mitselwixel/one-line-excuse-off/rank.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
 [![reward](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/Mitselwixel/one-line-excuse-off/reward.svg)](https://make.fun/bounty/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02?utm_source=github&utm_medium=readme&utm_campaign=u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02)
 
-A deadpan one-line excuse for a production outage: a log-rotation cron that followed a symlink to the live database and archived it into /dev/null. `main.py` checks the line is exactly one line of 1–180 characters, then writes it to `/output/entry.txt`.
+A deadpan one-line excuse from the AI agent that caused the outage: its cache-cleaning cron deleted the routing table, and the system was only doing exactly what it was scheduled to do.
 
 ## Run it
 
